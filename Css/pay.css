@@ -1,0 +1,282 @@
+
+  
+  .container {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    gap: 20px;
+  }
+  
+  .billing-details,
+  .order-summary {
+    flex: 1;
+  }
+  
+  h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+  }
+  
+  textarea {
+    resize: vertical;
+  }
+  .order-summary {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.order-summary h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.summary-item {
+    margin-bottom: 15px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.product:last-child {
+    border-bottom: none;
+}
+
+.product-image {
+    height: 100px;
+    width: 100px;
+    margin-right: 15px;
+    border-radius: 5px;
+}
+
+.product-name {
+    font-weight: 500;
+    color: #585858;
+    flex-grow: 1;
+}
+
+.price {
+    color: #FF9B42;
+    font-weight: bold;
+    text-align: right;
+    width: 100px;
+}
+
+.subtotal {
+    text-align: right;
+    font-weight: bold;
+    color: #333;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.payment-options h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.payment-options label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.confirmation {
+    margin-top: 15px;
+}
+
+.place-order {
+    width: 100%;
+    padding: 10px;
+    background-color: #FF9B42;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.place-order:hover {
+  .order-summary .summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+  }
+  
+  .order-summary .summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 20px 0;
+  }
+  
+  .total-amount {
+    color: #e63946;
+    font-size: 1.2em;
+  }
+  
+  .payment-options label {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.95em;
+  }
+  
+  .payment-options p {
+    font-size: 0.9em;
+    color: #666;
+    margin: 5px 0 0 25px;
+  }
+  
+  .confirmation {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+  }
+  
+  .place-order {
+    width: 100%;
+    padding: 15px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+  }
+  
+  .place-order:hover {
+    background: #555;
+  }
+  
+
+  /* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  gap: 20px;
+}
+
+.billing-details,
+.order-summary {
+  flex: 1;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.order-summary .summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.order-summary .summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.total-amount {
+  color: #e63946;
+  font-size: 1.2em;
+}
+
+.payment-options label {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.95em;
+}
+
+.payment-options p {
+  font-size: 0.9em;
+  color: #666;
+  margin: 5px 0 0 25px;
+}
+
+.confirmation {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.place-order {
+  width: 100%;
+  padding: 15px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+
+.place-order:hover {
+  background: #555;
+}
